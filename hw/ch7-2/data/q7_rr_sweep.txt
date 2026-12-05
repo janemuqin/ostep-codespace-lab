@@ -1,0 +1,12 @@
+=== q=1 ===
+  Average -- Response: 1.00  Turnaround 599.00  Wait 399.00
+=== q=5 ===
+  Average -- Response: 5.00  Turnaround 595.00  Wait 395.00
+=== q=10 ===
+  Average -- Response: 10.00  Turnaround 590.00  Wait 390.00
+=== q=50 ===
+  Average -- Response: 50.00  Turnaround 550.00  Wait 350.00
+=== q=100 ===
+  Average -- Response: 100.00  Turnaround 500.00  Wait 300.00
+=== q=200 ===
+  Average -- Response: 200.00  Turnaround 400.00  Wait 200.00
