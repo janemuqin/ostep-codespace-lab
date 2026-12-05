@@ -1,0 +1,191 @@
+
+ARG seed -1
+ARG fork_percentage 0.8
+ARG actions 100
+ARG action_list 
+ARG show_tree False
+ARG just_final True
+ARG leaf_only False
+ARG local_reparent False
+ARG print_style fancy
+ARG solve True
+
+                           Process Tree:
+                               a
+
+Action: a forks b
+Action: b forks c
+Action: b forks d
+Action: a forks e
+Action: b forks f
+Action: c forks g
+Action: e forks h
+Action: c forks i
+Action: c EXITS
+Action: a forks j
+Action: j forks k
+Action: i forks l
+Action: g forks m
+Action: l forks n
+Action: i forks o
+Action: f forks p
+Action: k forks q
+Action: q forks r
+Action: e EXITS
+Action: q forks s
+Action: p forks t
+Action: q forks u
+Action: t forks v
+Action: l forks w
+Action: t forks x
+Action: u forks y
+Action: w forks z
+Action: v forks A
+Action: b forks B
+Action: x forks C
+Action: f EXITS
+Action: p forks D
+Action: p forks E
+Action: E forks F
+Action: E forks G
+Action: q forks H
+Action: E forks I
+Action: x forks J
+Action: d forks K
+Action: v forks L
+Action: F forks M
+Action: H forks N
+Action: J forks O
+Action: i forks P
+Action: l forks Q
+Action: B forks R
+Action: h forks S
+Action: G forks T
+Action: R forks U
+Action: L forks V
+Action: S forks W
+Action: F forks X
+Action: r forks Y
+Action: E forks Z
+Action: P forks aa
+Action: P forks ab
+Action: n forks ac
+Action: L forks ad
+Action: l forks ae
+Action: J forks af
+Action: B forks ag
+Action: G forks ah
+Action: U forks ai
+Action: y forks aj
+Action: I forks ak
+Action: p EXITS
+Action: h forks al
+Action: L forks am
+Action: ak EXITS
+Action: al forks an
+Action: X forks ao
+Action: aa forks ap
+Action: Z forks aq
+Action: t forks ar
+Action: M EXITS
+Action: y EXITS
+Action: r EXITS
+Action: b EXITS
+Action: U forks as
+Action: d forks at
+Action: J EXITS
+Action: m forks au
+Action: W EXITS
+Action: ac forks av
+Action: ad forks aw
+Action: D forks ax
+Action: ae forks ay
+Action: j forks az
+Action: g forks aA
+Action: aw EXITS
+Action: z EXITS
+Action: G forks aB
+Action: al forks aC
+Action: w forks aD
+Action: aC forks aE
+Action: ad forks aF
+Action: ad forks aG
+Action: D forks aH
+Action: ad EXITS
+Action: L forks aI
+
+                        Final Process Tree:
+                               a
+                               ├── g
+                               │   ├── m
+                               │   │   └── au
+                               │   └── aA
+                               ├── i
+                               │   ├── l
+                               │   │   ├── n
+                               │   │   │   └── ac
+                               │   │   │       └── av
+                               │   │   ├── w
+                               │   │   │   └── aD
+                               │   │   ├── Q
+                               │   │   └── ae
+                               │   │       └── ay
+                               │   ├── o
+                               │   └── P
+                               │       ├── aa
+                               │       │   └── ap
+                               │       └── ab
+                               ├── j
+                               │   ├── k
+                               │   │   └── q
+                               │   │       ├── s
+                               │   │       ├── u
+                               │   │       └── H
+                               │   │           └── N
+                               │   └── az
+                               ├── h
+                               │   ├── S
+                               │   └── al
+                               │       ├── an
+                               │       └── aC
+                               │           └── aE
+                               ├── t
+                               │   └── ar
+                               ├── v
+                               │   └── L
+                               │       ├── V
+                               │       ├── am
+                               │       └── aI
+                               ├── A
+                               ├── x
+                               ├── C
+                               ├── D
+                               │   ├── ax
+                               │   └── aH
+                               ├── E
+                               ├── F
+                               ├── X
+                               │   └── ao
+                               ├── G
+                               │   └── aB
+                               ├── T
+                               ├── ah
+                               ├── I
+                               ├── Z
+                               │   └── aq
+                               ├── aj
+                               ├── Y
+                               ├── d
+                               │   └── at
+                               ├── K
+                               ├── B
+                               ├── R
+                               ├── U
+                               │   └── as
+                               ├── ai
+                               ├── ag
+                               ├── O
+                               ├── af
+                               ├── aF
+                               └── aG
+

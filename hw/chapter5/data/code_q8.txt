@@ -1,0 +1,2 @@
+4
+[Parent] Pipeline (ls | wc -l) completed.

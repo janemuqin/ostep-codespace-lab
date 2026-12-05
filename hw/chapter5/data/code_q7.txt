@@ -1,0 +1,1 @@
+[Parent] Child finished; parent stdout still works.

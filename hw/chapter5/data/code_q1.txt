@@ -1,0 +1,6 @@
+[Parent before fork] PID=34595, x=100
+[Child initial]      PID=34597, x=100
+[Child modified]     PID=34597, x=200
+[Parent before fork] PID=34595, x=100
+[Parent modified]    PID=34595, x=300
+[Parent after wait]  PID=34595, x=300

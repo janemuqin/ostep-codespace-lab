@@ -1,0 +1,36 @@
+=== Running exec variant 1 ===
+total 16
+-rw-rw-rw-  1 vscode root   1074 Dec  5 09:10 LICENSE
+-rw-rw-rw-  1 vscode root    341 Dec  5 09:10 README.md
+drwxrwxrwx+ 4 vscode vscode 4096 Dec  5 09:12 ext
+drwxrwxrwx+ 6 vscode root   4096 Dec  5 09:41 hw
+=== Running exec variant 2 ===
+total 16
+-rw-rw-rw-  1 vscode root   1074 Dec  5 09:10 LICENSE
+-rw-rw-rw-  1 vscode root    341 Dec  5 09:10 README.md
+drwxrwxrwx+ 4 vscode vscode 4096 Dec  5 09:12 ext
+drwxrwxrwx+ 6 vscode root   4096 Dec  5 09:41 hw
+=== Running exec variant 3 ===
+total 16
+-rw-rw-rw-  1 vscode root   1074 Dec  5 09:10 LICENSE
+-rw-rw-rw-  1 vscode root    341 Dec  5 09:10 README.md
+drwxrwxrwx+ 4 vscode vscode 4096 Dec  5 09:12 ext
+drwxrwxrwx+ 6 vscode root   4096 Dec  5 09:41 hw
+=== Running exec variant 4 ===
+total 16
+-rw-rw-rw-  1 vscode root   1074 Dec  5 09:10 LICENSE
+-rw-rw-rw-  1 vscode root    341 Dec  5 09:10 README.md
+drwxrwxrwx+ 4 vscode vscode 4096 Dec  5 09:12 ext
+drwxrwxrwx+ 6 vscode root   4096 Dec  5 09:41 hw
+=== Running exec variant 5 ===
+total 16
+-rw-rw-rw-  1 vscode root   1074 Dec  5 09:10 LICENSE
+-rw-rw-rw-  1 vscode root    341 Dec  5 09:10 README.md
+drwxrwxrwx+ 4 vscode vscode 4096 Dec  5 09:12 ext
+drwxrwxrwx+ 6 vscode root   4096 Dec  5 09:41 hw
+=== Running exec variant 6 ===
+total 16
+-rw-rw-rw-  1 vscode root   1074 Dec  5 09:10 LICENSE
+-rw-rw-rw-  1 vscode root    341 Dec  5 09:10 README.md
+drwxrwxrwx+ 4 vscode vscode 4096 Dec  5 09:12 ext
+drwxrwxrwx+ 6 vscode root   4096 Dec  5 09:41 hw

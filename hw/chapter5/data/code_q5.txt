@@ -1,0 +1,2 @@
+[Child  PID=37221] wait() returned: -1 (errno: No child processes)
+[Parent PID=37219] wait() returned child PID: 37221

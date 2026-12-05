@@ -1,0 +1,27 @@
+
+ARG seed 10
+ARG fork_percentage 0.7
+ARG actions 5
+ARG action_list 
+ARG show_tree True
+ARG just_final True
+ARG leaf_only False
+ARG local_reparent False
+ARG print_style fancy
+ARG solve False
+
+                           Process Tree:
+                               a
+
+Action?
+Action?
+Action?
+Action?
+Action?
+
+                        Final Process Tree:
+                               a
+                               ├── b
+                               ├── d
+                               └── e
+

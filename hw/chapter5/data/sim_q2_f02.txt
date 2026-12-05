@@ -1,0 +1,121 @@
+
+ARG seed -1
+ARG fork_percentage 0.2
+ARG actions 100
+ARG action_list 
+ARG show_tree False
+ARG just_final True
+ARG leaf_only False
+ARG local_reparent False
+ARG print_style fancy
+ARG solve True
+
+                           Process Tree:
+                               a
+
+Action: a forks b
+Action: b EXITS
+Action: a forks c
+Action: c EXITS
+Action: a forks d
+Action: d EXITS
+Action: a forks e
+Action: e EXITS
+Action: a forks f
+Action: f forks g
+Action: g EXITS
+Action: f EXITS
+Action: a forks h
+Action: h forks i
+Action: i EXITS
+Action: h EXITS
+Action: a forks j
+Action: j EXITS
+Action: a forks k
+Action: k EXITS
+Action: a forks l
+Action: l EXITS
+Action: a forks m
+Action: m EXITS
+Action: a forks n
+Action: a forks o
+Action: o EXITS
+Action: n EXITS
+Action: a forks p
+Action: p EXITS
+Action: a forks q
+Action: q EXITS
+Action: a forks r
+Action: r forks s
+Action: r forks t
+Action: t EXITS
+Action: r EXITS
+Action: s EXITS
+Action: a forks u
+Action: u EXITS
+Action: a forks v
+Action: v EXITS
+Action: a forks w
+Action: w EXITS
+Action: a forks x
+Action: a forks y
+Action: x EXITS
+Action: y forks z
+Action: a forks A
+Action: A EXITS
+Action: y EXITS
+Action: z EXITS
+Action: a forks B
+Action: B EXITS
+Action: a forks C
+Action: a forks D
+Action: C EXITS
+Action: a forks E
+Action: D EXITS
+Action: a forks F
+Action: E EXITS
+Action: F forks G
+Action: F forks H
+Action: H EXITS
+Action: F EXITS
+Action: G EXITS
+Action: a forks I
+Action: I EXITS
+Action: a forks J
+Action: J EXITS
+Action: a forks K
+Action: a forks L
+Action: a forks M
+Action: L EXITS
+Action: M EXITS
+Action: a forks N
+Action: N EXITS
+Action: a forks O
+Action: O EXITS
+Action: K EXITS
+Action: a forks P
+Action: P EXITS
+Action: a forks Q
+Action: Q forks R
+Action: R EXITS
+Action: Q EXITS
+Action: a forks S
+Action: S EXITS
+Action: a forks T
+Action: T EXITS
+Action: a forks U
+Action: U EXITS
+Action: a forks V
+Action: V EXITS
+Action: a forks W
+Action: a forks X
+Action: W EXITS
+Action: X EXITS
+Action: a forks Y
+Action: Y forks Z
+
+                        Final Process Tree:
+                               a
+                               └── Y
+                                   └── Z
+
