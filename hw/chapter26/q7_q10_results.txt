@@ -1,0 +1,75 @@
+=== Q7-Q8: Fixed Interrupt Intervals (-i) ===
+--- bx=1 (expected 2) ---
+i=1  ->     1                            1006 halt
+i=2  ->     1                            1006 halt
+i=3  ->     2                            1006 halt
+i=4  ->     2                            1006 halt
+i=5  ->     2                            1006 halt
+i=6  ->     2                            1006 halt
+i=7  ->     2                            1006 halt
+i=8  ->     2                            1006 halt
+i=9  ->     2                            1006 halt
+i=12 ->     2                            1006 halt
+--- bx=100 (expected 200) ---
+i=1  ->   100                            1006 halt
+i=2  ->   100                            1006 halt
+i=3  ->   200                            1006 halt
+i=4  ->   150                            1006 halt
+i=5  ->   160                            1006 halt
+i=6  ->   200                            1006 halt
+i=7  ->   157                            1006 halt
+i=8  ->   150                            1006 halt
+i=9  ->   200                            1006 halt
+i=12 ->   200                            1006 halt
+=== Q9: wait-for-me.s (-a ax=1,bx=0 -i 1) ===
+ARG seed 0
+ARG numthreads 2
+ARG program ./ext/ostep-homework/threads-intro/wait-for-me.s
+ARG interrupt frequency 1
+ARG interrupt randomness False
+ARG argv ax=1,bx=0
+ARG load address 1000
+ARG memsize 128
+ARG memtrace 2000
+ARG regtrace 
+ARG cctrace False
+ARG printstats False
+ARG verbose False
+
+ 2000          Thread 0                Thread 1         
+    0   
+    0   1000 test $1, %ax
+    0   ------ Interrupt ------  ------ Interrupt ------  
+    0                            1000 test $1, %ax
+    0   ------ Interrupt ------  ------ Interrupt ------  
+    0   1001 je .signaller
+    0   ------ Interrupt ------  ------ Interrupt ------  
+    0                            1001 je .signaller
+    0   ------ Interrupt ------  ------ Interrupt ------  
+    1   1006 mov  $1, 2000
+=== Q10: wait-for-me.s (-a ax=0,bx=1 -i 1) ===
+ARG seed 0
+ARG numthreads 2
+ARG program ./ext/ostep-homework/threads-intro/wait-for-me.s
+ARG interrupt frequency 1
+ARG interrupt randomness False
+ARG argv ax=0,bx=1
+ARG load address 1000
+ARG memsize 128
+ARG memtrace 2000
+ARG regtrace 
+ARG cctrace False
+ARG printstats False
+ARG verbose False
+
+ 2000          Thread 0                Thread 1         
+    0   
+    0   1000 test $1, %ax
+    0   ------ Interrupt ------  ------ Interrupt ------  
+    0                            1000 test $1, %ax
+    0   ------ Interrupt ------  ------ Interrupt ------  
+    0   1001 je .signaller
+    0   ------ Interrupt ------  ------ Interrupt ------  
+    0                            1001 je .signaller
+    0   ------ Interrupt ------  ------ Interrupt ------  
+    0   1002 mov  2000, %cx
