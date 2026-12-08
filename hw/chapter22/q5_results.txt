@@ -1,0 +1,8 @@
+=== Q5 Real Trace LRU | Cache=2 ===
+
+=== Q5 Real Trace LRU | Cache=4 ===
+
+=== Q5 Real Trace LRU | Cache=16 ===
+
+=== Q5 Real Trace LRU | Cache=32 ===
+

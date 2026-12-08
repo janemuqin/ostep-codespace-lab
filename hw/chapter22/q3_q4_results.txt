@@ -1,0 +1,26 @@
+=== Q3 Random | OPT ===
+
+=== Q3 Random | LRU ===
+
+=== Q3 Random | CLOCK ===
+
+=== Q3 Random | FIFO ===
+
+=== Q3 Random | RAND ===
+
+=== Q4 Locality | OPT ===
+
+=== Q4 Locality | LRU ===
+
+=== Q4 Locality | CLOCK ===
+
+=== Q4 Locality | FIFO ===
+
+=== Q4 Locality | RAND ===
+
+=== Q4 CLOCK bits=1 ===
+
+=== Q4 CLOCK bits=2 ===
+
+=== Q4 CLOCK bits=3 ===
+

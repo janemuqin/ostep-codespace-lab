@@ -1,0 +1,554 @@
+=== Q1: Seeds 0, 1, 2 (-n 10) ===
+--- Seed 0 | FIFO ---
+ARG addresses -1
+ARG addressfile 
+ARG numaddrs 10
+ARG policy FIFO
+ARG clockbits 2
+ARG cachesize 3
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 8  MISS FirstIn ->          [8] <- Lastin  Replaced:- [Hits:0 Misses:1]
+Access: 7  MISS FirstIn ->       [8, 7] <- Lastin  Replaced:- [Hits:0 Misses:2]
+Access: 4  MISS FirstIn ->    [8, 7, 4] <- Lastin  Replaced:- [Hits:0 Misses:3]
+Access: 2  MISS FirstIn ->    [7, 4, 2] <- Lastin  Replaced:8 [Hits:0 Misses:4]
+Access: 5  MISS FirstIn ->    [4, 2, 5] <- Lastin  Replaced:7 [Hits:0 Misses:5]
+Access: 4  HIT  FirstIn ->    [4, 2, 5] <- Lastin  Replaced:- [Hits:1 Misses:5]
+Access: 7  MISS FirstIn ->    [2, 5, 7] <- Lastin  Replaced:4 [Hits:1 Misses:6]
+Access: 3  MISS FirstIn ->    [5, 7, 3] <- Lastin  Replaced:2 [Hits:1 Misses:7]
+Access: 4  MISS FirstIn ->    [7, 3, 4] <- Lastin  Replaced:5 [Hits:1 Misses:8]
+Access: 5  MISS FirstIn ->    [3, 4, 5] <- Lastin  Replaced:7 [Hits:1 Misses:9]
+
+FINALSTATS hits 1   misses 9   hitrate 10.00
+
+--- Seed 0 | LRU ---
+ARG addresses -1
+ARG addressfile 
+ARG numaddrs 10
+ARG policy LRU
+ARG clockbits 2
+ARG cachesize 3
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 8  MISS LRU ->          [8] <- MRU Replaced:- [Hits:0 Misses:1]
+Access: 7  MISS LRU ->       [8, 7] <- MRU Replaced:- [Hits:0 Misses:2]
+Access: 4  MISS LRU ->    [8, 7, 4] <- MRU Replaced:- [Hits:0 Misses:3]
+Access: 2  MISS LRU ->    [7, 4, 2] <- MRU Replaced:8 [Hits:0 Misses:4]
+Access: 5  MISS LRU ->    [4, 2, 5] <- MRU Replaced:7 [Hits:0 Misses:5]
+Access: 4  HIT  LRU ->    [2, 5, 4] <- MRU Replaced:- [Hits:1 Misses:5]
+Access: 7  MISS LRU ->    [5, 4, 7] <- MRU Replaced:2 [Hits:1 Misses:6]
+Access: 3  MISS LRU ->    [4, 7, 3] <- MRU Replaced:5 [Hits:1 Misses:7]
+Access: 4  HIT  LRU ->    [7, 3, 4] <- MRU Replaced:- [Hits:2 Misses:7]
+Access: 5  MISS LRU ->    [3, 4, 5] <- MRU Replaced:7 [Hits:2 Misses:8]
+
+FINALSTATS hits 2   misses 8   hitrate 20.00
+
+--- Seed 0 | OPT ---
+ARG addresses -1
+ARG addressfile 
+ARG numaddrs 10
+ARG policy OPT
+ARG clockbits 2
+ARG cachesize 3
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 8  MISS Left  ->          [8] <- Right Replaced:- [Hits:0 Misses:1]
+Access: 7  MISS Left  ->       [8, 7] <- Right Replaced:- [Hits:0 Misses:2]
+Access: 4  MISS Left  ->    [8, 7, 4] <- Right Replaced:- [Hits:0 Misses:3]
+Access: 2  MISS Left  ->    [7, 4, 2] <- Right Replaced:8 [Hits:0 Misses:4]
+Access: 5  MISS Left  ->    [7, 4, 5] <- Right Replaced:2 [Hits:0 Misses:5]
+Access: 4  HIT  Left  ->    [7, 4, 5] <- Right Replaced:- [Hits:1 Misses:5]
+Access: 7  HIT  Left  ->    [7, 4, 5] <- Right Replaced:- [Hits:2 Misses:5]
+Access: 3  MISS Left  ->    [4, 5, 3] <- Right Replaced:7 [Hits:2 Misses:6]
+Access: 4  HIT  Left  ->    [4, 5, 3] <- Right Replaced:- [Hits:3 Misses:6]
+Access: 5  HIT  Left  ->    [4, 5, 3] <- Right Replaced:- [Hits:4 Misses:6]
+
+FINALSTATS hits 4   misses 6   hitrate 40.00
+
+--- Seed 1 | FIFO ---
+ARG addresses -1
+ARG addressfile 
+ARG numaddrs 10
+ARG policy FIFO
+ARG clockbits 2
+ARG cachesize 3
+ARG maxpage 10
+ARG seed 1
+ARG notrace False
+
+Solving...
+
+Access: 1  MISS FirstIn ->          [1] <- Lastin  Replaced:- [Hits:0 Misses:1]
+Access: 8  MISS FirstIn ->       [1, 8] <- Lastin  Replaced:- [Hits:0 Misses:2]
+Access: 7  MISS FirstIn ->    [1, 8, 7] <- Lastin  Replaced:- [Hits:0 Misses:3]
+Access: 2  MISS FirstIn ->    [8, 7, 2] <- Lastin  Replaced:1 [Hits:0 Misses:4]
+Access: 4  MISS FirstIn ->    [7, 2, 4] <- Lastin  Replaced:8 [Hits:0 Misses:5]
+Access: 4  HIT  FirstIn ->    [7, 2, 4] <- Lastin  Replaced:- [Hits:1 Misses:5]
+Access: 6  MISS FirstIn ->    [2, 4, 6] <- Lastin  Replaced:7 [Hits:1 Misses:6]
+Access: 7  MISS FirstIn ->    [4, 6, 7] <- Lastin  Replaced:2 [Hits:1 Misses:7]
+Access: 0  MISS FirstIn ->    [6, 7, 0] <- Lastin  Replaced:4 [Hits:1 Misses:8]
+Access: 0  HIT  FirstIn ->    [6, 7, 0] <- Lastin  Replaced:- [Hits:2 Misses:8]
+
+FINALSTATS hits 2   misses 8   hitrate 20.00
+
+--- Seed 1 | LRU ---
+ARG addresses -1
+ARG addressfile 
+ARG numaddrs 10
+ARG policy LRU
+ARG clockbits 2
+ARG cachesize 3
+ARG maxpage 10
+ARG seed 1
+ARG notrace False
+
+Solving...
+
+Access: 1  MISS LRU ->          [1] <- MRU Replaced:- [Hits:0 Misses:1]
+Access: 8  MISS LRU ->       [1, 8] <- MRU Replaced:- [Hits:0 Misses:2]
+Access: 7  MISS LRU ->    [1, 8, 7] <- MRU Replaced:- [Hits:0 Misses:3]
+Access: 2  MISS LRU ->    [8, 7, 2] <- MRU Replaced:1 [Hits:0 Misses:4]
+Access: 4  MISS LRU ->    [7, 2, 4] <- MRU Replaced:8 [Hits:0 Misses:5]
+Access: 4  HIT  LRU ->    [7, 2, 4] <- MRU Replaced:- [Hits:1 Misses:5]
+Access: 6  MISS LRU ->    [2, 4, 6] <- MRU Replaced:7 [Hits:1 Misses:6]
+Access: 7  MISS LRU ->    [4, 6, 7] <- MRU Replaced:2 [Hits:1 Misses:7]
+Access: 0  MISS LRU ->    [6, 7, 0] <- MRU Replaced:4 [Hits:1 Misses:8]
+Access: 0  HIT  LRU ->    [6, 7, 0] <- MRU Replaced:- [Hits:2 Misses:8]
+
+FINALSTATS hits 2   misses 8   hitrate 20.00
+
+--- Seed 1 | OPT ---
+ARG addresses -1
+ARG addressfile 
+ARG numaddrs 10
+ARG policy OPT
+ARG clockbits 2
+ARG cachesize 3
+ARG maxpage 10
+ARG seed 1
+ARG notrace False
+
+Solving...
+
+Access: 1  MISS Left  ->          [1] <- Right Replaced:- [Hits:0 Misses:1]
+Access: 8  MISS Left  ->       [1, 8] <- Right Replaced:- [Hits:0 Misses:2]
+Access: 7  MISS Left  ->    [1, 8, 7] <- Right Replaced:- [Hits:0 Misses:3]
+Access: 2  MISS Left  ->    [1, 7, 2] <- Right Replaced:8 [Hits:0 Misses:4]
+Access: 4  MISS Left  ->    [1, 7, 4] <- Right Replaced:2 [Hits:0 Misses:5]
+Access: 4  HIT  Left  ->    [1, 7, 4] <- Right Replaced:- [Hits:1 Misses:5]
+Access: 6  MISS Left  ->    [1, 7, 6] <- Right Replaced:4 [Hits:1 Misses:6]
+Access: 7  HIT  Left  ->    [1, 7, 6] <- Right Replaced:- [Hits:2 Misses:6]
+Access: 0  MISS Left  ->    [1, 7, 0] <- Right Replaced:6 [Hits:2 Misses:7]
+Access: 0  HIT  Left  ->    [1, 7, 0] <- Right Replaced:- [Hits:3 Misses:7]
+
+FINALSTATS hits 3   misses 7   hitrate 30.00
+
+--- Seed 2 | FIFO ---
+ARG addresses -1
+ARG addressfile 
+ARG numaddrs 10
+ARG policy FIFO
+ARG clockbits 2
+ARG cachesize 3
+ARG maxpage 10
+ARG seed 2
+ARG notrace False
+
+Solving...
+
+Access: 9  MISS FirstIn ->          [9] <- Lastin  Replaced:- [Hits:0 Misses:1]
+Access: 9  HIT  FirstIn ->          [9] <- Lastin  Replaced:- [Hits:1 Misses:1]
+Access: 0  MISS FirstIn ->       [9, 0] <- Lastin  Replaced:- [Hits:1 Misses:2]
+Access: 0  HIT  FirstIn ->       [9, 0] <- Lastin  Replaced:- [Hits:2 Misses:2]
+Access: 8  MISS FirstIn ->    [9, 0, 8] <- Lastin  Replaced:- [Hits:2 Misses:3]
+Access: 7  MISS FirstIn ->    [0, 8, 7] <- Lastin  Replaced:9 [Hits:2 Misses:4]
+Access: 6  MISS FirstIn ->    [8, 7, 6] <- Lastin  Replaced:0 [Hits:2 Misses:5]
+Access: 3  MISS FirstIn ->    [7, 6, 3] <- Lastin  Replaced:8 [Hits:2 Misses:6]
+Access: 6  HIT  FirstIn ->    [7, 6, 3] <- Lastin  Replaced:- [Hits:3 Misses:6]
+Access: 6  HIT  FirstIn ->    [7, 6, 3] <- Lastin  Replaced:- [Hits:4 Misses:6]
+
+FINALSTATS hits 4   misses 6   hitrate 40.00
+
+--- Seed 2 | LRU ---
+ARG addresses -1
+ARG addressfile 
+ARG numaddrs 10
+ARG policy LRU
+ARG clockbits 2
+ARG cachesize 3
+ARG maxpage 10
+ARG seed 2
+ARG notrace False
+
+Solving...
+
+Access: 9  MISS LRU ->          [9] <- MRU Replaced:- [Hits:0 Misses:1]
+Access: 9  HIT  LRU ->          [9] <- MRU Replaced:- [Hits:1 Misses:1]
+Access: 0  MISS LRU ->       [9, 0] <- MRU Replaced:- [Hits:1 Misses:2]
+Access: 0  HIT  LRU ->       [9, 0] <- MRU Replaced:- [Hits:2 Misses:2]
+Access: 8  MISS LRU ->    [9, 0, 8] <- MRU Replaced:- [Hits:2 Misses:3]
+Access: 7  MISS LRU ->    [0, 8, 7] <- MRU Replaced:9 [Hits:2 Misses:4]
+Access: 6  MISS LRU ->    [8, 7, 6] <- MRU Replaced:0 [Hits:2 Misses:5]
+Access: 3  MISS LRU ->    [7, 6, 3] <- MRU Replaced:8 [Hits:2 Misses:6]
+Access: 6  HIT  LRU ->    [7, 3, 6] <- MRU Replaced:- [Hits:3 Misses:6]
+Access: 6  HIT  LRU ->    [7, 3, 6] <- MRU Replaced:- [Hits:4 Misses:6]
+
+FINALSTATS hits 4   misses 6   hitrate 40.00
+
+--- Seed 2 | OPT ---
+ARG addresses -1
+ARG addressfile 
+ARG numaddrs 10
+ARG policy OPT
+ARG clockbits 2
+ARG cachesize 3
+ARG maxpage 10
+ARG seed 2
+ARG notrace False
+
+Solving...
+
+Access: 9  MISS Left  ->          [9] <- Right Replaced:- [Hits:0 Misses:1]
+Access: 9  HIT  Left  ->          [9] <- Right Replaced:- [Hits:1 Misses:1]
+Access: 0  MISS Left  ->       [9, 0] <- Right Replaced:- [Hits:1 Misses:2]
+Access: 0  HIT  Left  ->       [9, 0] <- Right Replaced:- [Hits:2 Misses:2]
+Access: 8  MISS Left  ->    [9, 0, 8] <- Right Replaced:- [Hits:2 Misses:3]
+Access: 7  MISS Left  ->    [9, 0, 7] <- Right Replaced:8 [Hits:2 Misses:4]
+Access: 6  MISS Left  ->    [9, 0, 6] <- Right Replaced:7 [Hits:2 Misses:5]
+Access: 3  MISS Left  ->    [9, 6, 3] <- Right Replaced:0 [Hits:2 Misses:6]
+Access: 6  HIT  Left  ->    [9, 6, 3] <- Right Replaced:- [Hits:3 Misses:6]
+Access: 6  HIT  Left  ->    [9, 6, 3] <- Right Replaced:- [Hits:4 Misses:6]
+
+FINALSTATS hits 4   misses 6   hitrate 40.00
+
+=== Q2: Worst-Case Streams ===
+--- Stream 0..5 x4 | FIFO | C=5 ---
+ARG addresses 0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5
+ARG addressfile 
+ARG numaddrs 10
+ARG policy FIFO
+ARG clockbits 2
+ARG cachesize 5
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 0  MISS FirstIn ->          [0] <- Lastin  Replaced:- [Hits:0 Misses:1]
+Access: 1  MISS FirstIn ->       [0, 1] <- Lastin  Replaced:- [Hits:0 Misses:2]
+Access: 2  MISS FirstIn ->    [0, 1, 2] <- Lastin  Replaced:- [Hits:0 Misses:3]
+Access: 3  MISS FirstIn -> [0, 1, 2, 3] <- Lastin  Replaced:- [Hits:0 Misses:4]
+Access: 4  MISS FirstIn -> [0, 1, 2, 3, 4] <- Lastin  Replaced:- [Hits:0 Misses:5]
+Access: 5  MISS FirstIn -> [1, 2, 3, 4, 5] <- Lastin  Replaced:0 [Hits:0 Misses:6]
+Access: 0  MISS FirstIn -> [2, 3, 4, 5, 0] <- Lastin  Replaced:1 [Hits:0 Misses:7]
+Access: 1  MISS FirstIn -> [3, 4, 5, 0, 1] <- Lastin  Replaced:2 [Hits:0 Misses:8]
+Access: 2  MISS FirstIn -> [4, 5, 0, 1, 2] <- Lastin  Replaced:3 [Hits:0 Misses:9]
+Access: 3  MISS FirstIn -> [5, 0, 1, 2, 3] <- Lastin  Replaced:4 [Hits:0 Misses:10]
+Access: 4  MISS FirstIn -> [0, 1, 2, 3, 4] <- Lastin  Replaced:5 [Hits:0 Misses:11]
+Access: 5  MISS FirstIn -> [1, 2, 3, 4, 5] <- Lastin  Replaced:0 [Hits:0 Misses:12]
+Access: 0  MISS FirstIn -> [2, 3, 4, 5, 0] <- Lastin  Replaced:1 [Hits:0 Misses:13]
+Access: 1  MISS FirstIn -> [3, 4, 5, 0, 1] <- Lastin  Replaced:2 [Hits:0 Misses:14]
+Access: 2  MISS FirstIn -> [4, 5, 0, 1, 2] <- Lastin  Replaced:3 [Hits:0 Misses:15]
+Access: 3  MISS FirstIn -> [5, 0, 1, 2, 3] <- Lastin  Replaced:4 [Hits:0 Misses:16]
+Access: 4  MISS FirstIn -> [0, 1, 2, 3, 4] <- Lastin  Replaced:5 [Hits:0 Misses:17]
+Access: 5  MISS FirstIn -> [1, 2, 3, 4, 5] <- Lastin  Replaced:0 [Hits:0 Misses:18]
+Access: 0  MISS FirstIn -> [2, 3, 4, 5, 0] <- Lastin  Replaced:1 [Hits:0 Misses:19]
+Access: 1  MISS FirstIn -> [3, 4, 5, 0, 1] <- Lastin  Replaced:2 [Hits:0 Misses:20]
+Access: 2  MISS FirstIn -> [4, 5, 0, 1, 2] <- Lastin  Replaced:3 [Hits:0 Misses:21]
+Access: 3  MISS FirstIn -> [5, 0, 1, 2, 3] <- Lastin  Replaced:4 [Hits:0 Misses:22]
+Access: 4  MISS FirstIn -> [0, 1, 2, 3, 4] <- Lastin  Replaced:5 [Hits:0 Misses:23]
+Access: 5  MISS FirstIn -> [1, 2, 3, 4, 5] <- Lastin  Replaced:0 [Hits:0 Misses:24]
+
+FINALSTATS hits 0   misses 24   hitrate 0.00
+
+--- Stream 0..5 x4 | LRU | C=5 ---
+ARG addresses 0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5
+ARG addressfile 
+ARG numaddrs 10
+ARG policy LRU
+ARG clockbits 2
+ARG cachesize 5
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 0  MISS LRU ->          [0] <- MRU Replaced:- [Hits:0 Misses:1]
+Access: 1  MISS LRU ->       [0, 1] <- MRU Replaced:- [Hits:0 Misses:2]
+Access: 2  MISS LRU ->    [0, 1, 2] <- MRU Replaced:- [Hits:0 Misses:3]
+Access: 3  MISS LRU -> [0, 1, 2, 3] <- MRU Replaced:- [Hits:0 Misses:4]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:- [Hits:0 Misses:5]
+Access: 5  MISS LRU -> [1, 2, 3, 4, 5] <- MRU Replaced:0 [Hits:0 Misses:6]
+Access: 0  MISS LRU -> [2, 3, 4, 5, 0] <- MRU Replaced:1 [Hits:0 Misses:7]
+Access: 1  MISS LRU -> [3, 4, 5, 0, 1] <- MRU Replaced:2 [Hits:0 Misses:8]
+Access: 2  MISS LRU -> [4, 5, 0, 1, 2] <- MRU Replaced:3 [Hits:0 Misses:9]
+Access: 3  MISS LRU -> [5, 0, 1, 2, 3] <- MRU Replaced:4 [Hits:0 Misses:10]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:11]
+Access: 5  MISS LRU -> [1, 2, 3, 4, 5] <- MRU Replaced:0 [Hits:0 Misses:12]
+Access: 0  MISS LRU -> [2, 3, 4, 5, 0] <- MRU Replaced:1 [Hits:0 Misses:13]
+Access: 1  MISS LRU -> [3, 4, 5, 0, 1] <- MRU Replaced:2 [Hits:0 Misses:14]
+Access: 2  MISS LRU -> [4, 5, 0, 1, 2] <- MRU Replaced:3 [Hits:0 Misses:15]
+Access: 3  MISS LRU -> [5, 0, 1, 2, 3] <- MRU Replaced:4 [Hits:0 Misses:16]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:17]
+Access: 5  MISS LRU -> [1, 2, 3, 4, 5] <- MRU Replaced:0 [Hits:0 Misses:18]
+Access: 0  MISS LRU -> [2, 3, 4, 5, 0] <- MRU Replaced:1 [Hits:0 Misses:19]
+Access: 1  MISS LRU -> [3, 4, 5, 0, 1] <- MRU Replaced:2 [Hits:0 Misses:20]
+Access: 2  MISS LRU -> [4, 5, 0, 1, 2] <- MRU Replaced:3 [Hits:0 Misses:21]
+Access: 3  MISS LRU -> [5, 0, 1, 2, 3] <- MRU Replaced:4 [Hits:0 Misses:22]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:23]
+Access: 5  MISS LRU -> [1, 2, 3, 4, 5] <- MRU Replaced:0 [Hits:0 Misses:24]
+
+FINALSTATS hits 0   misses 24   hitrate 0.00
+
+--- Stream 0..5 x4 | OPT | C=5 ---
+ARG addresses 0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5
+ARG addressfile 
+ARG numaddrs 10
+ARG policy OPT
+ARG clockbits 2
+ARG cachesize 5
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 0  MISS Left  ->          [0] <- Right Replaced:- [Hits:0 Misses:1]
+Access: 1  MISS Left  ->       [0, 1] <- Right Replaced:- [Hits:0 Misses:2]
+Access: 2  MISS Left  ->    [0, 1, 2] <- Right Replaced:- [Hits:0 Misses:3]
+Access: 3  MISS Left  -> [0, 1, 2, 3] <- Right Replaced:- [Hits:0 Misses:4]
+Access: 4  MISS Left  -> [0, 1, 2, 3, 4] <- Right Replaced:- [Hits:0 Misses:5]
+Access: 5  MISS Left  -> [0, 1, 2, 3, 5] <- Right Replaced:4 [Hits:0 Misses:6]
+Access: 0  HIT  Left  -> [0, 1, 2, 3, 5] <- Right Replaced:- [Hits:1 Misses:6]
+Access: 1  HIT  Left  -> [0, 1, 2, 3, 5] <- Right Replaced:- [Hits:2 Misses:6]
+Access: 2  HIT  Left  -> [0, 1, 2, 3, 5] <- Right Replaced:- [Hits:3 Misses:6]
+Access: 3  HIT  Left  -> [0, 1, 2, 3, 5] <- Right Replaced:- [Hits:4 Misses:6]
+Access: 4  MISS Left  -> [0, 1, 2, 5, 4] <- Right Replaced:3 [Hits:4 Misses:7]
+Access: 5  HIT  Left  -> [0, 1, 2, 5, 4] <- Right Replaced:- [Hits:5 Misses:7]
+Access: 0  HIT  Left  -> [0, 1, 2, 5, 4] <- Right Replaced:- [Hits:6 Misses:7]
+Access: 1  HIT  Left  -> [0, 1, 2, 5, 4] <- Right Replaced:- [Hits:7 Misses:7]
+Access: 2  HIT  Left  -> [0, 1, 2, 5, 4] <- Right Replaced:- [Hits:8 Misses:7]
+Access: 3  MISS Left  -> [0, 1, 5, 4, 3] <- Right Replaced:2 [Hits:8 Misses:8]
+Access: 4  HIT  Left  -> [0, 1, 5, 4, 3] <- Right Replaced:- [Hits:9 Misses:8]
+Access: 5  HIT  Left  -> [0, 1, 5, 4, 3] <- Right Replaced:- [Hits:10 Misses:8]
+Access: 0  HIT  Left  -> [0, 1, 5, 4, 3] <- Right Replaced:- [Hits:11 Misses:8]
+Access: 1  HIT  Left  -> [0, 1, 5, 4, 3] <- Right Replaced:- [Hits:12 Misses:8]
+Access: 2  MISS Left  -> [0, 5, 4, 3, 2] <- Right Replaced:1 [Hits:12 Misses:9]
+Access: 3  HIT  Left  -> [0, 5, 4, 3, 2] <- Right Replaced:- [Hits:13 Misses:9]
+Access: 4  HIT  Left  -> [0, 5, 4, 3, 2] <- Right Replaced:- [Hits:14 Misses:9]
+Access: 5  HIT  Left  -> [0, 5, 4, 3, 2] <- Right Replaced:- [Hits:15 Misses:9]
+
+FINALSTATS hits 15   misses 9   hitrate 62.50
+
+--- Stream 0..5 x4 | FIFO | C=6 ---
+ARG addresses 0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5
+ARG addressfile 
+ARG numaddrs 10
+ARG policy FIFO
+ARG clockbits 2
+ARG cachesize 6
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 0  MISS FirstIn ->          [0] <- Lastin  Replaced:- [Hits:0 Misses:1]
+Access: 1  MISS FirstIn ->       [0, 1] <- Lastin  Replaced:- [Hits:0 Misses:2]
+Access: 2  MISS FirstIn ->    [0, 1, 2] <- Lastin  Replaced:- [Hits:0 Misses:3]
+Access: 3  MISS FirstIn -> [0, 1, 2, 3] <- Lastin  Replaced:- [Hits:0 Misses:4]
+Access: 4  MISS FirstIn -> [0, 1, 2, 3, 4] <- Lastin  Replaced:- [Hits:0 Misses:5]
+Access: 5  MISS FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:0 Misses:6]
+Access: 0  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:1 Misses:6]
+Access: 1  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:2 Misses:6]
+Access: 2  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:3 Misses:6]
+Access: 3  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:4 Misses:6]
+Access: 4  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:5 Misses:6]
+Access: 5  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:6 Misses:6]
+Access: 0  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:7 Misses:6]
+Access: 1  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:8 Misses:6]
+Access: 2  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:9 Misses:6]
+Access: 3  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:10 Misses:6]
+Access: 4  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:11 Misses:6]
+Access: 5  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:12 Misses:6]
+Access: 0  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:13 Misses:6]
+Access: 1  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:14 Misses:6]
+Access: 2  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:15 Misses:6]
+Access: 3  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:16 Misses:6]
+Access: 4  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:17 Misses:6]
+Access: 5  HIT  FirstIn -> [0, 1, 2, 3, 4, 5] <- Lastin  Replaced:- [Hits:18 Misses:6]
+
+FINALSTATS hits 18   misses 6   hitrate 75.00
+
+--- Stream 0..5 x4 | LRU | C=6 ---
+ARG addresses 0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5,0,1,2,3,4,5
+ARG addressfile 
+ARG numaddrs 10
+ARG policy LRU
+ARG clockbits 2
+ARG cachesize 6
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 0  MISS LRU ->          [0] <- MRU Replaced:- [Hits:0 Misses:1]
+Access: 1  MISS LRU ->       [0, 1] <- MRU Replaced:- [Hits:0 Misses:2]
+Access: 2  MISS LRU ->    [0, 1, 2] <- MRU Replaced:- [Hits:0 Misses:3]
+Access: 3  MISS LRU -> [0, 1, 2, 3] <- MRU Replaced:- [Hits:0 Misses:4]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:- [Hits:0 Misses:5]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:0 Misses:6]
+Access: 0  HIT  LRU -> [1, 2, 3, 4, 5, 0] <- MRU Replaced:- [Hits:1 Misses:6]
+Access: 1  HIT  LRU -> [2, 3, 4, 5, 0, 1] <- MRU Replaced:- [Hits:2 Misses:6]
+Access: 2  HIT  LRU -> [3, 4, 5, 0, 1, 2] <- MRU Replaced:- [Hits:3 Misses:6]
+Access: 3  HIT  LRU -> [4, 5, 0, 1, 2, 3] <- MRU Replaced:- [Hits:4 Misses:6]
+Access: 4  HIT  LRU -> [5, 0, 1, 2, 3, 4] <- MRU Replaced:- [Hits:5 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:6 Misses:6]
+Access: 0  HIT  LRU -> [1, 2, 3, 4, 5, 0] <- MRU Replaced:- [Hits:7 Misses:6]
+Access: 1  HIT  LRU -> [2, 3, 4, 5, 0, 1] <- MRU Replaced:- [Hits:8 Misses:6]
+Access: 2  HIT  LRU -> [3, 4, 5, 0, 1, 2] <- MRU Replaced:- [Hits:9 Misses:6]
+Access: 3  HIT  LRU -> [4, 5, 0, 1, 2, 3] <- MRU Replaced:- [Hits:10 Misses:6]
+Access: 4  HIT  LRU -> [5, 0, 1, 2, 3, 4] <- MRU Replaced:- [Hits:11 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:12 Misses:6]
+Access: 0  HIT  LRU -> [1, 2, 3, 4, 5, 0] <- MRU Replaced:- [Hits:13 Misses:6]
+Access: 1  HIT  LRU -> [2, 3, 4, 5, 0, 1] <- MRU Replaced:- [Hits:14 Misses:6]
+Access: 2  HIT  LRU -> [3, 4, 5, 0, 1, 2] <- MRU Replaced:- [Hits:15 Misses:6]
+Access: 3  HIT  LRU -> [4, 5, 0, 1, 2, 3] <- MRU Replaced:- [Hits:16 Misses:6]
+Access: 4  HIT  LRU -> [5, 0, 1, 2, 3, 4] <- MRU Replaced:- [Hits:17 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:18 Misses:6]
+
+FINALSTATS hits 18   misses 6   hitrate 75.00
+
+--- MRU Worst Stream | MRU C=5 vs C=6 vs OPT ---
+ARG addresses 0,1,2,3,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5
+ARG addressfile 
+ARG numaddrs 10
+ARG policy MRU
+ARG clockbits 2
+ARG cachesize 5
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 0  MISS LRU ->          [0] <- MRU Replaced:- [Hits:0 Misses:1]
+Access: 1  MISS LRU ->       [0, 1] <- MRU Replaced:- [Hits:0 Misses:2]
+Access: 2  MISS LRU ->    [0, 1, 2] <- MRU Replaced:- [Hits:0 Misses:3]
+Access: 3  MISS LRU -> [0, 1, 2, 3] <- MRU Replaced:- [Hits:0 Misses:4]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:- [Hits:0 Misses:5]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:6]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:7]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:8]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:9]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:10]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:11]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:12]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:13]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:14]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:15]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:16]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:17]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:18]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:19]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:20]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:21]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:22]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:5 [Hits:0 Misses:23]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 5] <- MRU Replaced:4 [Hits:0 Misses:24]
+
+FINALSTATS hits 0   misses 24   hitrate 0.00
+
+ARG addresses 0,1,2,3,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5
+ARG addressfile 
+ARG numaddrs 10
+ARG policy MRU
+ARG clockbits 2
+ARG cachesize 6
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 0  MISS LRU ->          [0] <- MRU Replaced:- [Hits:0 Misses:1]
+Access: 1  MISS LRU ->       [0, 1] <- MRU Replaced:- [Hits:0 Misses:2]
+Access: 2  MISS LRU ->    [0, 1, 2] <- MRU Replaced:- [Hits:0 Misses:3]
+Access: 3  MISS LRU -> [0, 1, 2, 3] <- MRU Replaced:- [Hits:0 Misses:4]
+Access: 4  MISS LRU -> [0, 1, 2, 3, 4] <- MRU Replaced:- [Hits:0 Misses:5]
+Access: 5  MISS LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:0 Misses:6]
+Access: 4  HIT  LRU -> [0, 1, 2, 3, 5, 4] <- MRU Replaced:- [Hits:1 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:2 Misses:6]
+Access: 4  HIT  LRU -> [0, 1, 2, 3, 5, 4] <- MRU Replaced:- [Hits:3 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:4 Misses:6]
+Access: 4  HIT  LRU -> [0, 1, 2, 3, 5, 4] <- MRU Replaced:- [Hits:5 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:6 Misses:6]
+Access: 4  HIT  LRU -> [0, 1, 2, 3, 5, 4] <- MRU Replaced:- [Hits:7 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:8 Misses:6]
+Access: 4  HIT  LRU -> [0, 1, 2, 3, 5, 4] <- MRU Replaced:- [Hits:9 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:10 Misses:6]
+Access: 4  HIT  LRU -> [0, 1, 2, 3, 5, 4] <- MRU Replaced:- [Hits:11 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:12 Misses:6]
+Access: 4  HIT  LRU -> [0, 1, 2, 3, 5, 4] <- MRU Replaced:- [Hits:13 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:14 Misses:6]
+Access: 4  HIT  LRU -> [0, 1, 2, 3, 5, 4] <- MRU Replaced:- [Hits:15 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:16 Misses:6]
+Access: 4  HIT  LRU -> [0, 1, 2, 3, 5, 4] <- MRU Replaced:- [Hits:17 Misses:6]
+Access: 5  HIT  LRU -> [0, 1, 2, 3, 4, 5] <- MRU Replaced:- [Hits:18 Misses:6]
+
+FINALSTATS hits 18   misses 6   hitrate 75.00
+
+ARG addresses 0,1,2,3,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5,4,5
+ARG addressfile 
+ARG numaddrs 10
+ARG policy OPT
+ARG clockbits 2
+ARG cachesize 5
+ARG maxpage 10
+ARG seed 0
+ARG notrace False
+
+Solving...
+
+Access: 0  MISS Left  ->          [0] <- Right Replaced:- [Hits:0 Misses:1]
+Access: 1  MISS Left  ->       [0, 1] <- Right Replaced:- [Hits:0 Misses:2]
+Access: 2  MISS Left  ->    [0, 1, 2] <- Right Replaced:- [Hits:0 Misses:3]
+Access: 3  MISS Left  -> [0, 1, 2, 3] <- Right Replaced:- [Hits:0 Misses:4]
+Access: 4  MISS Left  -> [0, 1, 2, 3, 4] <- Right Replaced:- [Hits:0 Misses:5]
+Access: 5  MISS Left  -> [0, 1, 2, 4, 5] <- Right Replaced:3 [Hits:0 Misses:6]
+Access: 4  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:1 Misses:6]
+Access: 5  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:2 Misses:6]
+Access: 4  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:3 Misses:6]
+Access: 5  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:4 Misses:6]
+Access: 4  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:5 Misses:6]
+Access: 5  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:6 Misses:6]
+Access: 4  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:7 Misses:6]
+Access: 5  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:8 Misses:6]
+Access: 4  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:9 Misses:6]
+Access: 5  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:10 Misses:6]
+Access: 4  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:11 Misses:6]
+Access: 5  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:12 Misses:6]
+Access: 4  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:13 Misses:6]
+Access: 5  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:14 Misses:6]
+Access: 4  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:15 Misses:6]
+Access: 5  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:16 Misses:6]
+Access: 4  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:17 Misses:6]
+Access: 5  HIT  Left  -> [0, 1, 2, 4, 5] <- Right Replaced:- [Hits:18 Misses:6]
+
+FINALSTATS hits 18   misses 6   hitrate 75.00
+
