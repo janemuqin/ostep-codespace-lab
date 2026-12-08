@@ -1,0 +1,5 @@
+=== swapon -s ===
+=== free -m ===
+               total        used        free      shared  buff/cache   available
+Mem:            7942        2278        1120          64        4922        5663
+Swap:              0           0           0

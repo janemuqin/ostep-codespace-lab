@@ -1,0 +1,32 @@
+=== 64 MB ===
+allocating 67108864 bytes (64.00 MB)
+loop 0 in 63.15 ms (bandwidth: 1013.45 MB/s)
+loop 1 in 4.08 ms (bandwidth: 15689.72 MB/s)
+loop 2 in 3.97 ms (bandwidth: 16125.16 MB/s)
+loop 3 in 4.02 ms (bandwidth: 15912.94 MB/s)
+loop 4 in 4.30 ms (bandwidth: 14890.74 MB/s)
+=== 256 MB ===
+allocating 268435456 bytes (256.00 MB)
+loop 0 in 282.46 ms (bandwidth: 906.32 MB/s)
+loop 1 in 15.47 ms (bandwidth: 16543.79 MB/s)
+loop 2 in 16.51 ms (bandwidth: 15501.94 MB/s)
+loop 3 in 16.28 ms (bandwidth: 15725.80 MB/s)
+loop 4 in 16.15 ms (bandwidth: 15855.14 MB/s)
+=== 512 MB ===
+allocating 536870912 bytes (512.00 MB)
+loop 0 in 542.31 ms (bandwidth: 944.12 MB/s)
+loop 1 in 40.35 ms (bandwidth: 12688.38 MB/s)
+loop 2 in 31.55 ms (bandwidth: 16230.70 MB/s)
+loop 3 in 34.85 ms (bandwidth: 14690.68 MB/s)
+loop 4 in 35.85 ms (bandwidth: 14280.95 MB/s)
+=== 1024 MB ===
+allocating 1073741824 bytes (1024.00 MB)
+loop 0 in 1016.31 ms (bandwidth: 1007.57 MB/s)
+loop 1 in 69.61 ms (bandwidth: 14710.35 MB/s)
+loop 2 in 79.32 ms (bandwidth: 12909.59 MB/s)
+loop 3 in 80.81 ms (bandwidth: 12672.47 MB/s)
+loop 4 in 81.16 ms (bandwidth: 12617.52 MB/s)
+=== 2048 MB ===
+allocating 2147483648 bytes (2048.00 MB)
+loop 0 in 2309.04 ms (bandwidth: 886.95 MB/s)
+loop 1 in 124.69 ms (bandwidth: 16424.47 MB/s)
