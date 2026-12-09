@@ -1,0 +1,34 @@
+=== Q3: Few data blocks (-d 2 -n 100) ===
+ARG seed 0
+ARG numInodes 8
+ARG numData 2
+ARG numRequests 100
+ARG reverse False
+ARG printFinal False
+
+Initial state
+
+inode bitmap  10000000
+inodes       [d a:0 r:2][][][][][][][]
+data bitmap   10
+data         [(.,0) (..,0)][]
+
+mkdir("/g");
+File system out of data blocks; rerun with more via command-line flag?
+=== Q4: Few inodes (-i 2 -n 100) ===
+ARG seed 0
+ARG numInodes 2
+ARG numData 8
+ARG numRequests 100
+ARG reverse False
+ARG printFinal False
+
+Initial state
+
+inode bitmap  10
+inodes       [d a:0 r:2][]
+data bitmap   10000000
+data         [(.,0) (..,0)][][][][][][][]
+
+mkdir("/g");
+File system out of inodes; rerun with more via command-line flag?
