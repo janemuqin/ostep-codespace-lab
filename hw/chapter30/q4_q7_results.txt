@@ -1,0 +1,7 @@
+=== Q4: Sleep at c3 (holding lock), -m 1 ===
+=== Q5: Sleep at c3 (holding lock), -m 3 ===
+Total time: 11.01 seconds
+=== Q6: Sleep at c6 (after unlock), -m 1 ===
+Total time: 5.00 seconds
+=== Q7: Sleep at c6 (after unlock), -m 3 ===
+Total time: 5.01 seconds

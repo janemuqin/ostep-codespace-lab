@@ -1,0 +1,44 @@
+=== Q9: main-one-cv-while (1P + 2C -> hangs) ===
+Run 1 exit_code=124 (124=hung/deadlocked)
+Run 2 exit_code=124 (124=hung/deadlocked)
+Run 3 exit_code=124 (124=hung/deadlocked)
+=== Q10: main-two-cvs-if (1P + 2C -> empty buffer crash) ===
+error: tried to get an empty buffer
+=== Q11: extra-unlock vs correct version (code diff & single run) ===
+--- ./ext/ostep-homework/threads-cv/main-two-cvs-while.c	2026-12-05 09:12:28.159464341 +0000
++++ ./ext/ostep-homework/threads-cv/main-two-cvs-while-extra-unlock.c	2026-12-05 09:12:28.159464341 +0000
+@@ -12,7 +12,6 @@
+ 
+ #include "pc-header.h"
+ 
+-// used in producer/consumer signaling protocol
+ pthread_cond_t empty  = PTHREAD_COND_INITIALIZER;
+ pthread_cond_t fill   = PTHREAD_COND_INITIALIZER;
+ pthread_mutex_t m     = PTHREAD_MUTEX_INITIALIZER;
+@@ -46,7 +45,9 @@
+ 	while (num_full == max) {   p2;
+ 	    Cond_wait(&empty, &m);  p3;
+ 	}
++	Mutex_unlock(&m);
+ 	do_fill(base + i);          p4;
++	Mutex_lock(&m);
+ 	Cond_signal(&fill);         p5;
+ 	Mutex_unlock(&m);           p6;
+     }
+@@ -62,7 +63,9 @@
+ 	while (num_full == 0) {    c2;
+ 	    Cond_wait(&fill, &m);  c3;
+         }
++	Mutex_unlock(&m);
+ 	tmp = do_get();            c4;
++	Mutex_lock(&m);
+ 	Cond_signal(&empty);       c5;
+ 	Mutex_unlock(&m);          c6;
+ 	consumed_count++;
+@@ -80,5 +83,3 @@
+ // and all the other related stuff
+ #include "main-common.c"
+ 
+-
+-
+exit_code=0
