@@ -1,0 +1,7 @@
+=== Q1-Q3: vector-deadlock (-n 2 -d, deadlocked runs out of 20) ===
+-l 1 : 0 / 20
+-l 10 : 0 / 20
+-l 100 : 0 / 20
+-l 1000 : 16 / 20
+-l 10000 : 18 / 20
+-n 1 -l 1000 : 0 / 20

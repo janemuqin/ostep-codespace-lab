@@ -1,0 +1,6 @@
+=== Q5-Q10: Time in seconds (-l 100000 -d, median of 5) ===
+version                      | n=2 same | n=2 -p   | n=4 same | n=4 -p  
+vector-global-order          | 0.03     | 0.02     | 0.19     | 0.03    
+vector-try-wait              | 0.06     | 0.01     | 0.21     | 0.03    
+vector-avoid-hold-and-wait   | 0.02     | 0.02     | 0.06     | 0.03    
+vector-nolock                | 0.10     | 0.03     | 0.25     | 0.06    
