@@ -1,0 +1,21 @@
+=== Q1-Q4: flag.s (-t 2 -a bx=10,bx=10, expected count=20) ===
+flag.s -i 1  ->    10                            1011 halt
+flag.s -i 2  ->    10                            1011 halt
+flag.s -i 3  ->    13                            1011 halt
+flag.s -i 5  ->    18                            1011 halt
+flag.s -i 10 ->    19                            1011 halt
+flag.s -i 11 ->    20                            1011 halt
+flag.s -i 13 ->    17                            1011 halt
+flag.s -i 20 ->    19                            1011 halt
+=== Q5-Q8: test-and-set.s (fixed -i & random -r) ===
+tas.s  -i 1  ->    20                            1011 halt
+tas.s  -i 2  ->    20                            1011 halt
+tas.s  -i 3  ->    20                            1011 halt
+tas.s  -i 5  ->    20                            1011 halt
+tas.s  -i 10 ->    20                            1011 halt
+tas.s  -i 11 ->    20                            1011 halt
+tas.s  -i 13 ->    20                            1011 halt
+tas.s  -i 20 ->    20                            1011 halt
+tas.s  -r -s 0 ->    20                            1011 halt
+tas.s  -r -s 1 ->    20                            1011 halt
+tas.s  -r -s 2 ->    20                            1011 halt

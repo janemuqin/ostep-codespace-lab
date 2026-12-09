@@ -1,0 +1,10 @@
+=== Q9-Q11: ticket.s (Fairness & Final Count) ===
+ticket.s -i 1  ->    20                            1013 halt
+ticket.s -i 3  ->    20                            1013 halt
+ticket.s -i 5  ->    20                            1013 halt
+ticket.s -i 10 ->    20                            1013 halt
+=== Q12-Q13: Instructions Executed (test-and-set.s vs yield.s) ===
+i=3  | tas=409 | yield=456 | saved=-47
+i=5  | tas=359 | yield=377 | saved=-18
+i=9  | tas=328 | yield=311 | saved=17
+i=15 | tas=383 | yield=301 | saved=82
